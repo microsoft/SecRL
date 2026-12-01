@@ -173,6 +173,11 @@ class GenerationTests(unittest.TestCase):
 
 
 class ArgumentTests(unittest.TestCase):
+    def test_upstream_subdirectory_is_not_a_pinned_checkout(self):
+        root = Path(os.environ.get("EXCYTIN_CHECKOUT", fixtures.UPSTREAM))
+        with self.assertRaisesRegex(ValueError, "root of the pinned"):
+            load_upstream(root / "configs")
+
     def test_rejects_mixed_mode_options_and_propagates_native_errors(self):
         for argv, message in ((["--config", "config.json"], "strict-evidence"),
                               (["--pipeline", "strict-evidence", "--", "--run", "x", "5"], "not native run arguments")):

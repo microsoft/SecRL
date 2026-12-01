@@ -16,8 +16,12 @@ def load_upstream(checkout: Path) -> dict[str, ModuleType]:
     if sys.version_info < (3, 11):
         raise RuntimeError("pinned Excytin declares Python>=3.11; SecRL's Python>=3.10 core remains supported")
     checkout = checkout.resolve()
-    head = subprocess.run(["git", "--no-pager", "-C", str(checkout), "rev-parse", "HEAD"],
-                          check=True, text=True, capture_output=True).stdout.strip()
+    root, head = subprocess.run(
+        ["git", "--no-pager", "-C", str(checkout), "rev-parse", "--show-toplevel", "HEAD"],
+        check=True, text=True, capture_output=True,
+    ).stdout.splitlines()
+    if Path(root).resolve() != checkout or not (checkout / "src/excytin2/__init__.py").is_file():
+        raise ValueError("upstream checkout must be the root of the pinned ExCyTIn source tree")
     if head != UPSTREAM_COMMIT:
         raise ValueError("upstream checkout is not the approved baseline")
     subprocess.run(["git", "--no-pager", "-C", str(checkout), "diff", "--quiet", "--no-ext-diff",
