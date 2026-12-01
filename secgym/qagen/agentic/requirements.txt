@@ -1,0 +1,15 @@
+# Agentic generation from a SecRL checkout, without the historical Gym/agent stack.
+aiolimiter>=1,<2
+duckdb>=1.4.3,<2
+mysql-connector-python>=8,<10
+networkx
+numpy
+openai>=1.40
+pyarrow
+pydantic>=2.8,<3
+pydantic-settings>=2.3,<3
+python-dotenv
+pytz>=2024.1
+PyYAML>=6,<7
+sqlglot>=27,<28
+tiktoken>=0.12,<1
