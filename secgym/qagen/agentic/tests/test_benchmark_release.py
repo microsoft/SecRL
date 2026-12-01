@@ -26,7 +26,7 @@ class BenchmarkReleaseTests(unittest.TestCase):
             self.assertEqual(len(rows), manifest["questions"])
             return rows
 
-        tasks = records("student-tasks.jsonl")
+        tasks = records("questions.jsonl")
         answers = records("answer-key.jsonl")
         self.assertEqual(len({t["id"] for t in tasks}), len(tasks))
         self.assertEqual(len({(t["context"], t["question"]) for t in tasks}), len(tasks))

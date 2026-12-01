@@ -20,7 +20,7 @@ per-incident and tenant breakdown, calibration records, and tier methodology.
 
 ## Files and usage
 
-- [student-tasks.jsonl](student-tasks.jsonl) is the **student input**. Each
+- [questions.jsonl](questions.jsonl) contains the **questions and context**, without answers. Each
   JSON line has `id`, `scope`, `context` and `question`. The 50 external
   originals also retain `revision_id`, `serving_view_id` and `answer_format`.
 - [answer-key.jsonl](answer-key.jsonl) is **for evaluators, not model input**.
