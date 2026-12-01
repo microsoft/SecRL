@@ -8,9 +8,9 @@ from pathlib import Path
 
 import duckdb
 
-from secgym.qagen.agentic.graph import build_graph
-from secgym.qagen.agentic.ledger import file_sha256
-from secgym.qagen.agentic.serving import ServingPolicy, export_public_view
+from secgym.qagen.agentic.snapshot.graph import build_graph
+from secgym.qagen.agentic.snapshot.ledger import file_sha256
+from secgym.qagen.agentic.snapshot.serving import ServingPolicy, export_public_view
 
 PARENT_HASH = "a"*64
 ALERT_ID = "11111111-1111-4111-8111-111111111111"

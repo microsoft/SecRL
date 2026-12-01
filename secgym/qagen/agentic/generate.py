@@ -49,7 +49,7 @@ def _generate(args: argparse.Namespace) -> int:
         if args.native_args[:1] != ["--"]:
             raise ValueError("Pass native run arguments after --, for example: -- --run my-run 5")
 
-        from .v2.upstream import load_upstream
+        from .v2.generation.upstream import load_upstream
 
         cli = load_upstream(Path(checkout))["pipeline"]
         cli.main(["run", *args.native_args[1:]])
@@ -58,7 +58,8 @@ def _generate(args: argparse.Namespace) -> int:
     if args.upstream_checkout or args.native_args:
         raise ValueError("Strict-evidence uses upstream_checkout and scope from --config, not native run arguments.")
 
-    from .v2.native_controller import NativeRunConfig, run_native
+    from .v2.generation.config import NativeRunConfig
+    from .v2.generation.controller import run_native
 
     if args.print_config_schema:
         if args.config or args.output:
@@ -71,8 +72,8 @@ def _generate(args: argparse.Namespace) -> int:
     if config.execution != "bounded-native-qualification":
         raise ValueError("The generation CLI requires execution='bounded-native-qualification', not an owned-test config.")
     if args.check_config:
-        from .v2.transport import validate_catalog_binding
-        from .v2.upstream import load_upstream
+        from .v2.gateway.spec import validate_catalog_binding
+        from .v2.generation.upstream import load_upstream
 
         modules = load_upstream(config.upstream_checkout)
         type(modules["settings"].get_settings().roles).model_validate(config.roles)

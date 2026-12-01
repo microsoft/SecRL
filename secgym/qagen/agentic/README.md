@@ -66,7 +66,7 @@ python -m secgym.qagen.agentic.generate --pipeline strict-evidence \
   --config /path/to/native-run.json --output /private/runs/incident5-new
 ```
 
-Use a [NativeRunConfig](v2/native_controller.py), **not** an upstream YAML
+Use a [NativeRunConfig](v2/generation/config.py), **not** an upstream YAML
 file, a cohort supervisor config, or a revision/evaluation manifest.
 `--check-config` checks the typed run configuration, checkout, roles and
 catalog bindings. It does not open the telemetry databases, contact the
@@ -89,8 +89,8 @@ Bind these inputs explicitly:
 
 For an existing site config, `--check-config` checks its bindings before
 spending anything. The full schema can be redirected to
-a file for tooling. [Public-view production](serving.py), the [source bundle
-contract](v2/runtime.py), and the [SecRL controller](v2/native_controller.py)
+a file for tooling. [Public-view production](snapshot/serving.py), the [source bundle
+contract](v2/runtime/io.py), and the [SecRL controller](v2/generation/controller.py)
 define the source, model and scoring inputs.
 
 The command prints the execution status, `checkpoint_qualified` (final native
@@ -101,6 +101,30 @@ use the frozen `question_export.public` for the student and
 `question_export.private` for the grader. An unscorable rubric, duplicate
 selection, pre-panel rejection, or interrupted run is not a retained strict
 question. A student miss is a measurement, not an instruction to rewrite.
+
+## Where to read the code
+
+Start at [generate.py](generate.py). `default` goes directly to the pinned
+[upstream loader](v2/generation/upstream.py). For `strict-evidence`, follow
+[configuration](v2/generation/config.py) → [controller](v2/generation/controller.py)
+→ [native pipeline stages](v2/generation/pipeline.py). The remaining packages
+have distinct responsibilities:
+
+| Package | Owns |
+|---|---|
+| [snapshot/](snapshot/) | Input contracts, raw observation normalization, graph construction, query limits and public projections. |
+| [evidence/](evidence/) | Evidence verification, alternative witness proofs and typed answer comparisons. |
+| [v2/source/](v2/source/) | Verified source leases, prepared graph bundles, scoped native views and read-only SQL. |
+| [v2/gateway/](v2/gateway/) | The Copilot gateway adapter used by the strict workflow. [endpoint](v2/gateway/endpoint.py) and [SDK](v2/gateway/sdk.py) bind the local service; the [role router](v2/gateway/router.py) selects an exact deployment; the [client](v2/gateway/client.py) meters each dispatch. Framing, retries, token bounds and pricing live alongside them. |
+| [v2/evaluation/](v2/evaluation/) | Frozen checkpoints, source support, solver trials, reviewer policy and authenticated replay. The shared [measurement protocol](v2/protocol.py) defines difficulty bands. |
+| [v2/runtime/](v2/runtime/) | Run ownership, resource accounting, metered DuckDB/file access and immutable artifact writes. |
+
+The CLI and serialized configuration/data formats are unchanged by this
+layout; the previous flat Python imports are not compatibility entry points.
+Prepared graphs, token-counter bindings and grade revisions include
+implementation digests. Rebuild or rebind these with the current producers
+when their hashes change; do not relabel an old receipt or edit its hashes.
+Existing benchmark questions, answer keys and historical grades do not change.
 
 ## Verification and compatibility
 

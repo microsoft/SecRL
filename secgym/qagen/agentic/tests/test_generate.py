@@ -15,15 +15,20 @@ from pathlib import Path
 from unittest.mock import patch
 
 import duckdb
-
 import generation_fixture as fixtures
+
 from secgym.qagen.agentic import generate
-from secgym.qagen.agentic.contracts import fingerprint
-from secgym.qagen.agentic.v2 import native_controller as controller
-from secgym.qagen.agentic.v2.input_bound import ResponsesInputBound
+from secgym.qagen.agentic.snapshot.contracts import fingerprint
+from secgym.qagen.agentic.v2.gateway.spec import NATIVE_JSON_POLICY, TransportSpec
+from secgym.qagen.agentic.v2.gateway.tokens import ResponsesInputBound
+from secgym.qagen.agentic.v2.generation import controller
+from secgym.qagen.agentic.v2.generation.upstream import load_upstream
 from secgym.qagen.agentic.v2.protocol import json_digest
-from secgym.qagen.agentic.v2.transport import NATIVE_JSON_POLICY, TransportSpec
-from secgym.qagen.agentic.v2.upstream import load_upstream
+from secgym.qagen.agentic.v2.runtime.budget import LifetimeLedger
+from secgym.qagen.agentic.v2.runtime.io import VerifiedSourceSession
+from secgym.qagen.agentic.v2.source import prepared
+from secgym.qagen.agentic.v2.source.bridge import OwnedSourceBridge
+from secgym.qagen.agentic.v2.source.sql import NativePublicQueryEngine
 
 
 class GenerationTests(unittest.TestCase):
@@ -37,6 +42,41 @@ class GenerationTests(unittest.TestCase):
         self.addCleanup(self.fixture.doCleanups)
         self.fixture.setUp()
         self.addCleanup(self.modules["settings"].init_settings)
+
+    def test_prepared_source_reopens_and_rejects_changed_adapter(self):
+        config, root = self.fixture.config, self.fixture.root
+        store = root / "shared"
+
+        def unlock_fixture_dirs():
+            for directory, _, _ in os.walk(store):
+                Path(directory).chmod(0o700)
+
+        self.addCleanup(unlock_fixture_dirs)
+        ledger = LifetimeLedger(root / "prepare" / "ledger.sqlite", config.resources)
+        self.addCleanup(ledger.close)
+        session = VerifiedSourceSession(ledger, config.source, engine_type=NativePublicQueryEngine)
+        self.addCleanup(session.close)
+        specs = tuple({(s["etype"], s["tbl"]) for s in self.modules["graph"].SPECS
+                       if s["tbl"] in session.verifier.tables and session.verifier.tables[s["tbl"]]["rows"]})
+        options = dict(spec_keys=specs, row_limit=config.row_limit, edge_limit=config.edge_limit,
+                       bulk_limits=config.bulk_limits, alert_id=config.alert_id)
+        ref = prepared.prepare_source(session, self.checkout, store, config.scope, config.window, **options)
+        lease = prepared.PreparedSourceLease(ledger, ref.base, ref.window)
+        self.addCleanup(lease.close)
+        with patch.object(self.modules["graph"], "build_edges", side_effect=AssertionError("unexpected rebuild")):
+            reader = OwnedSourceBridge(self.checkout, session.verifier, root / "reader", config.scope, config.window,
+                                       native_complete=True, resource_ledger=ledger, source_lease=session.source,
+                                       prepared=lease, **options)
+        self.addCleanup(reader.close)
+        lease.require(reader)
+
+        hash_file = prepared.file_sha256
+        def changed_io(path):
+            return "0" * 64 if path.name == "io.py" else hash_file(path)
+
+        with patch.object(prepared, "file_sha256", side_effect=changed_io):
+            with self.assertRaisesRegex(ValueError, "source/builder/spec identity"):
+                lease.require(reader)
 
     def test_default_native_run_generates_and_finalizes_without_secrl_checkpoints(self):
         root = self.fixture.root

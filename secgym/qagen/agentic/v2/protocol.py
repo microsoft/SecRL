@@ -9,10 +9,10 @@ from typing import Annotated, Literal
 
 from pydantic import Field, model_serializer, model_validator
 
-from ..contracts import Contract, Digest, Text, fingerprint
-from ..query import Scalar
-from .lifecycle import SourceIdentity
-from .resources import ModelAccountingPolicy
+from ..snapshot.contracts import Contract, Digest, Text, fingerprint
+from ..snapshot.query import Scalar
+from .runtime.budget import ModelAccountingPolicy
+from .source.lifecycle import SourceIdentity
 
 PROTOCOL_VERSION = "secrl-v2-bootstrap-25sql-3x3-v1"
 NATIVE_FRAMING_PROTOCOL_VERSION = "secrl-v2-bootstrap-25sql-3x3-native-framing-v2"

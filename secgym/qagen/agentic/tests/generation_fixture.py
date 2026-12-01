@@ -12,24 +12,26 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from synthetic_source import ALERT_ID, PARENT_HASH, source_fixture
-from secgym.qagen.agentic.azure_generation import AzureGenerationConfig
-from secgym.qagen.agentic.contracts import PublicScope, TimeWindow, fingerprint
-from secgym.qagen.agentic.evidence import EvidenceVerifier
-from secgym.qagen.agentic.gateway import GatewayConfig
-from secgym.qagen.agentic.ledger import file_sha256
-from secgym.qagen.agentic.mysql_serving import open_duckdb_engine
-from secgym.qagen.agentic.query import QueryLimits
-from secgym.qagen.agentic.v2.input_bound import INPUT_POLICY, ResponsesInputBound
-from secgym.qagen.agentic.v2.lifecycle import source_identity
-from secgym.qagen.agentic.v2.native_controller import NativeRunConfig
-from secgym.qagen.agentic.v2.native_sql import NativePublicQueryEngine
-from secgym.qagen.agentic.v2.pricing import CopilotCreditTariff, CopilotTariffTier
+
+from secgym.qagen.agentic.snapshot.contracts import PublicScope, TimeWindow, fingerprint
+from secgym.qagen.agentic.snapshot.ledger import file_sha256
+from secgym.qagen.agentic.snapshot.mysql_serving import open_duckdb_engine
+from secgym.qagen.agentic.snapshot.query import QueryLimits
+from secgym.qagen.agentic.evidence.verifier import EvidenceVerifier
+from secgym.qagen.agentic.v2.gateway.endpoint import GatewayConfig
+from secgym.qagen.agentic.v2.gateway.pricing import CopilotCreditTariff, CopilotTariffTier, TokenPrice
+from secgym.qagen.agentic.v2.gateway.retry import TeacherRetryPolicy
+from secgym.qagen.agentic.v2.gateway.sdk import AzureGenerationConfig
+from secgym.qagen.agentic.v2.gateway.spec import TransportSpec
+from secgym.qagen.agentic.v2.gateway.tokens import INPUT_POLICY, ResponsesInputBound
+from secgym.qagen.agentic.v2.generation.config import NativeRunConfig
+from secgym.qagen.agentic.v2.generation.upstream import load_upstream
 from secgym.qagen.agentic.v2.protocol import EvaluationProtocol, PanelModel, json_digest
-from secgym.qagen.agentic.v2.resources import RunLimits
-from secgym.qagen.agentic.v2.runtime import SourceArtifact, SourceSpec
-from secgym.qagen.agentic.v2.source import OwnedSourceBridge
-from secgym.qagen.agentic.v2.transport import TeacherRetryPolicy, TokenPrice, TransportSpec
-from secgym.qagen.agentic.v2.upstream import load_upstream
+from secgym.qagen.agentic.v2.runtime.budget import RunLimits
+from secgym.qagen.agentic.v2.runtime.io import SourceArtifact, SourceSpec
+from secgym.qagen.agentic.v2.source.bridge import OwnedSourceBridge
+from secgym.qagen.agentic.v2.source.lifecycle import source_identity
+from secgym.qagen.agentic.v2.source.sql import NativePublicQueryEngine
 
 UPSTREAM = Path(__file__).resolve().parents[5] / "Excytin_2_0"
 WINDOW = TimeWindow.model_validate_json('{"start":"2024-01-01T00:00:00Z","end":"2024-01-10T00:00:00Z"}')
