@@ -15,6 +15,8 @@ There are **678 incident-scoped** and **67 tenant-scoped** questions. All 111
 additional originals in `999 minus 888` were excluded by release decision,
 not labeled as 111 individual failures. Do not combine grades from the two
 different panels into a single empirical difficulty scale.
+See the [scope and difficulty report](SCOPE_AND_DIFFICULTY.md) for the
+per-incident and tenant breakdown, calibration records, and tier methodology.
 
 ## Files and usage
 
