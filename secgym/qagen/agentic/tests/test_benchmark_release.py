@@ -16,6 +16,10 @@ DATASET = Path(__file__).resolve().parents[3] / "questions" / "agentic" / "v1"
 class BenchmarkReleaseTests(unittest.TestCase):
     def test_paired_release_files_and_prompt_boundary(self):
         manifest = json.loads((DATASET / "manifest.json").read_bytes())
+        self.assertEqual(set(manifest), {
+            "benchmark", "dataset_version", "questions", "by_scope", "by_difficulty",
+            "calibration_only_ids", "files",
+        })
 
         def records(name):
             data = (DATASET / name).read_bytes()
@@ -28,19 +32,15 @@ class BenchmarkReleaseTests(unittest.TestCase):
 
         tasks = records("questions.jsonl")
         answers = records("answer-key.jsonl")
-        self.assertEqual(len({t["id"] for t in tasks}), len(tasks))
+        question_ids = {t["id"] for t in tasks}
+        self.assertEqual(len(question_ids), len(tasks))
         self.assertEqual(len({(t["context"], t["question"]) for t in tasks}), len(tasks))
         self.assertEqual(Counter(t["scope"] for t in tasks), manifest["by_scope"])
-        populations = manifest["populations_in_file_order"]
-        self.assertEqual(sum(p["count"] for p in populations), len(tasks))
-        offset = 0
-        for group in populations:
-            ids = {t["id"] for t in tasks[offset:offset + group["count"]]}
-            if "calibration_only_ids" in group:
-                calibration = set(group["calibration_only_ids"])
-                self.assertTrue(calibration <= ids)
-                self.assertEqual(len(ids - calibration), group["challenge"])
-            offset += group["count"]
+        self.assertEqual(sum(manifest["by_difficulty"].values()), len(tasks))
+        calibration = manifest["calibration_only_ids"]
+        self.assertEqual(len(calibration), len(set(calibration)))
+        self.assertTrue(set(calibration) <= question_ids)
+        self.assertEqual(len(calibration), manifest["by_difficulty"]["Very Easy"])
 
         for task, key in zip(tasks, answers, strict=True):
             with self.subTest(id=task["id"]):

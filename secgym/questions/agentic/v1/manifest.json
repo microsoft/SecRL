@@ -2,40 +2,17 @@
   "benchmark": "SecRL v2",
   "dataset_version": "v1",
   "questions": 745,
-  "populations_in_file_order": [
-    {
-      "population": "legacy_references",
-      "count": 641
-    },
-    {
-      "population": "generated_native_selected",
-      "count": 54,
-      "native_nine_trial_bands": {
-        "Easy": 33,
-        "Medium": 17,
-        "Hard": 1,
-        "VeryEasy": 3
-      },
-      "challenge": 51,
-      "calibration_only_ids": [
-        "6fc0af4ecae74f868308175640adbb21316deb14f11810449e8f1e6ba263f2e9",
-        "492ad6099114162593f41c287dd6c8dcdffb37400544bcb1b81c4f65d4ceff86",
-        "74b80003ec38a47f36718c20121732b7461819baac881d2fec693dd058f2cee0"
-      ]
-    },
-    {
-      "population": "external_888_originals",
-      "count": 50,
-      "external_four_model_bands": {
-        "Easy": 41,
-        "Medium": 1,
-        "Hard": 8
-      },
-      "tier_basis_counts": {
-        "observed_panel_verdicts": 46,
-        "published_aggregate_constrained": 4
-      }
-    }
+  "by_difficulty": {
+    "Very Easy": 3,
+    "Easy": 74,
+    "Medium": 18,
+    "Hard": 9,
+    "Unrated": 641
+  },
+  "calibration_only_ids": [
+    "6fc0af4ecae74f868308175640adbb21316deb14f11810449e8f1e6ba263f2e9",
+    "492ad6099114162593f41c287dd6c8dcdffb37400544bcb1b81c4f65d4ceff86",
+    "74b80003ec38a47f36718c20121732b7461819baac881d2fec693dd058f2cee0"
   ],
   "by_scope": {
     "incident:133": 68,
@@ -50,8 +27,6 @@
     "incident:55": 131,
     "tenant": 67
   },
-  "excluded_999_minus_888": 111,
-  "rewrites_included": 0,
   "files": {
     "questions.jsonl": {
       "rows": 745,
