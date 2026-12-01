@@ -1,0 +1,745 @@
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":false},"id":"v4:X133-r1-L147"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"MFA requirement satisfied by claim in the token"},"id":"v4:X133-r1-L35"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":27},"id":"v4:X134-r1-L27"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X134-r1-L87"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X134-r3-E183"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X166-r1-L11"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["177.61.62.10","180.85.182.185"]},"id":"v4:X322-r1-L149"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["automation"]},"id":"v4:X322-r1-L34"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X34-r1-L99"}
+{"answer":{"kind":"time","tolerance":1,"tolerance_unit":"seconds","type":"timestamp","value":"2024-06-27T14:45:04.052521Z"},"id":"v4:X39-r1-L169"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"pwdlastset=0"},"id":"v4:X39-r1-L205"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-srv2016"},"id":"v4:X5-r1-L09"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DatabaseEncryptionKey"},"id":"v4:X5-r1-L129"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":401},"id":"v4:X5-r1-L165"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["401"]},"id":"v4:X5-r1-L51"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-07T11:46:28Z"},"id":"v4:X55-r1-L113"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"bjenkins"},"id":"v4:X55-r1-L13"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-07T11:46:25Z"},"id":"v4:X55-r1-L145"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["201.179.227.120"]},"id":"v4:X55-r1-L227"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"4c63805f-bb3d-4ebb-8ec9-a4062c99126a"},"id":"v8.1:agentic_v1:X166-r1-L09"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"9BHfqRUT7Eygk7tG5dYAAA"},"id":"v8.1:agentic_v1:X55-r1-L14"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u121"},"id":"v8.1:agentic_v2c:X134-r2-L46"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"170.54.121.63"},"id":"v8.1:agentic_v2c:X134-r2-L67"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"unredacted dba universal layer llc"},"id":"v8.1:agentic_v2c:X166-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevado-win11f-averyk","vnevado-win11f-cameronv"]},"id":"v8.1:agentic_v2c:X166-r3-E29"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevadokeyvault/vnevado-dc-defender","vnevadokeyvault/vnevado-jump-dp5hn","vnevadokeyvault/vnevado-linux-hazeld","vnevadokeyvault/vnevado-srv2016-santiago","vnevadokeyvault/vnevado-win10b-lucasb","vnevadokeyvault/vnevado-win10c-noaho","vnevadokeyvault/vnevado-win10d-raphaelt","vnevadokeyvault/vnevado-win10e-samuelf","vnevadokeyvault/vnevado-win10g-bwalker","vnevadokeyvault/vnevado-win10r-k1pt7ez","vnevadokeyvault/vnevado-win10s-taylorz","vnevadokeyvault/vnevado-win10v-tgs2z","vnevadokeyvault/vnevado-win11a-nathans","vnevadokeyvault/vnevado-win11f-cameronv","vnevadokeyvault/vnevado-win11f-averyk","vnevadokeyvault/vnevado-win11h-alyssat"]},"id":"v8.1:agentic_v2c:X166-r3-E84"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"1.129.222.146"},"id":"v8.1:agentic_v2c:X322-r2-L58"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["User1Password","User2Password","User3Password","interCA"]},"id":"v8.1:agentic_v2c:X39-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"vnevadokeyvault"},"id":"v8.1:agentic_v2c:X39-r2-L62"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"vnevadokeyvault"},"id":"v8.1:agentic_v2c:X5-r1-L05"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"VNEVADO-DC-defender"},"id":"v8.1:agentic_v2c:X5-r3-E37"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":839429151},"id":"v8.1:agentic_v2c:X55-r3-E82"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["DtkD6LnMIEyGgczU7q8VAA"]},"id":"v8.1:requalify_v1:Q-agentic_v1-X134-r1-L06"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Microsoft People Cards Service","Office 365 SharePoint Online"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X166-r2-L46"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DatabaseEncryptionKey"},"id":"v8.1:salvage:X5-r1-L20"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"RunCommandExtension.exe"},"id":"v4:X133-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"LogonFailed - WrongPassword"},"id":"v4:X133-r1-L02"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X133-r1-L105"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["secretlist denied"]},"id":"v4:X133-r1-L11"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DismissUser"},"id":"v4:X133-r1-L111"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":6},"id":"v4:X133-r1-L115"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u121"},"id":"v4:X133-r1-L117"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"85.238.205.75"},"id":"v4:X133-r1-L123"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xj47"},"id":"v4:X133-r1-L15"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Administrator directly assigns user to access package"},"id":"v4:X133-r1-L151"}
+{"answer":{"kind":"text","tolerance":0,"type":"number","value":403},"id":"v4:X133-r1-L167"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Block Legacy Auth","DemoUsers restriction","MFA for all","POC CTF Read only TOU","Sec Analysts General TOU"]},"id":"v4:X133-r1-L177"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["xj47 | authentication/fido2Methods"]},"id":"v4:X133-r1-L199"}
+{"answer":{"kind":"count","tolerance":null,"type":"number","value":1},"id":"v4:X133-r1-L203"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["u589"]},"id":"v4:X133-r1-L209"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Block Legacy Auth","DemoUsers restriction"]},"id":"v4:X133-r1-L211"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"userPassedMFADrivenByRiskBasedPolicy"},"id":"v4:X133-r1-L229"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["MFA_Demo_Exclusion"]},"id":"v4:X133-r1-L243"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-dc"},"id":"v4:X133-r1-L25"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":8},"id":"v4:X133-r1-L41"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"cannot determine"},"id":"v4:X133-r1-L51"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["u121@a.alpineskihouse.co"]},"id":"v4:X133-r1-L71"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["MFA exclusion eligibility"]},"id":"v4:X133-r1-L77"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Mobile app notification"},"id":"v4:X133-r1-L79"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Authenticator App with Notification and Code"},"id":"v4:X133-r1-L83"}
+{"answer":{"kind":"minutes","tolerance":0.1,"type":"number","value":149.5},"id":"v4:X133-r1-L85"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"66.144.135.84"},"id":"v4:X133-r1-L99"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X134-r1-L01"}
+{"answer":{"kind":"time","tolerance":null,"type":"timestamp","value":"2024-07-17T11:03:43.517130Z"},"id":"v4:X134-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"sender mailbox only"},"id":"v4:X134-r1-L09"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"cannot determine"},"id":"v4:X134-r1-L121"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["MFA 3h exclusion"]},"id":"v4:X134-r1-L141"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X134-r1-L151"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["drive","getlinkedinstatus","licensedetails","mysite","subscribedskus"]},"id":"v4:X134-r1-L173"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DisableUser"},"id":"v4:X134-r1-L177"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Inbox","Sent Items","Deleted Items"]},"id":"v4:X134-r1-L32"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":16},"id":"v4:X134-r1-L33"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"alyssat@vnevado.alpineskihouse.co"},"id":"v4:X134-r1-L59"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["markasread=true","movetofolder=rss feeds","stopprocessingrules=true","subjectorbodycontainswords=payment;bank statement;transfer;account"]},"id":"v4:X134-r1-L75"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xavierb"},"id":"v4:X166-r1-L139"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"72.5.72.208"},"id":"v4:X166-r1-L148"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-win11f"]},"id":"v4:X166-r1-L201"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"194.145.188.98"},"id":"v4:X166-r1-L22"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":24},"id":"v4:X166-r1-L39"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Microsoft People Cards Service","Office 365 SharePoint Online"]},"id":"v4:X166-r1-L43"}
+{"answer":{"kind":"time","tolerance":0,"type":"timestamp","value":"2024-07-16T02:10:10Z"},"id":"v4:X166-r1-L45"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-22T09:41:23.107201Z"},"id":"v4:X166-r1-L61"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["cdyw58@vnevado.alpineskihouse.co","lucasb@vnevado.alpineskihouse.co","xavierb@hulabde.m365dpoc.com","xavierb@vnevado.alpineskihouse.co"]},"id":"v4:X166-r1-L69"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"MFA requirement satisfied by claim in the token"},"id":"v4:X322-r1-L11"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":9},"id":"v4:X322-r1-L123"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["raphaelt"]},"id":"v4:X322-r1-L135"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-30T15:14:33.313925Z"},"id":"v4:X322-r1-L139"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X322-r1-L145"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Image003.jpg"},"id":"v4:X322-r1-L156"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"image003.jpg"},"id":"v4:X322-r1-L165"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X322-r1-L167"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"RunCommandExtension.exe"},"id":"v4:X322-r1-L21"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Rubeus"},"id":"v4:X322-r1-L29"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X322-r1-L47"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":10},"id":"v4:X322-r1-L49"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Microsoft People Cards Service"]},"id":"v4:X322-r1-L57"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["it@contosodonotexists.com"]},"id":"v4:X322-r1-L95"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"dcade91e-b489-41a8-9d99-923272412a9a_1.zip"},"id":"v4:X34-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"HKEY_CURRENT_USER\\S-1-5-21-1870156660-7534030218-135086563-1193\\Software\\Microsoft\\Office\\16.0\\Word\\Security\\Trusted Documents\\TrustRecords"},"id":"v4:X34-r1-L102"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X34-r1-L103"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Global Administrator"]},"id":"v4:X34-r1-L119"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["VNEVADO-DC-defender","VNEVADO-Win10V-tgs2z","VNEVADO-Win10S-taylorz"]},"id":"v4:X34-r1-L177"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101@a.alpineskihouse.co"},"id":"v4:X34-r1-L37"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["685f331b-db9f-4f71-8bd7-98a504ed1e8b"]},"id":"v4:X34-r1-L63"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"400 Bad Request"},"id":"v4:X38-r1-L03"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":[400]},"id":"v4:X38-r1-L05"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X38-r1-L13"}
+{"answer":{"kind":"minutes","tolerance":0.005,"type":"number","value":252.94},"id":"v4:X38-r1-L17"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["avoriaz-sql1"]},"id":"v4:X38-r1-L22"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"Orchestrator.ps1"},"id":"v4:X38-r1-L35"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X38-r3-J101"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"after"},"id":"v4:X39-r1-L129"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["High / TokenElevationTypeFull"]},"id":"v4:X39-r1-L133"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["lucasb"]},"id":"v4:X39-r1-L134"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Mimik Emails - AlpineSkiHouse"},"id":"v4:X39-r1-L153"}
+{"answer":{"kind":"count","tolerance":1,"type":"number","value":6},"id":"v4:X39-r1-L180"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"vnevado-win10v|23008063"},"id":"v4:X39-r1-L191"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["samr","srvsvc","lsarpc"]},"id":"v4:X39-r1-L206"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"118.254.65.186"},"id":"v4:X39-r1-L21"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["Microsoft Teams Services"]},"id":"v4:X39-r1-L211"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X39-r1-L29"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["deleted"]},"id":"v4:X39-r1-L39"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"DomainDominance27.zip"},"id":"v4:X39-r1-L59"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["bdadmin | S-1-5-32-544 | no recorded authentication"]},"id":"v4:X39-r1-L71"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"kyleg"},"id":"v4:X39-r1-L79"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"member"},"id":"v4:X39-r3-E236"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Vallee Nevado"]},"id":"v4:X39-r3-J238"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"harveyr@vnevado.alpineskihouse.co"},"id":"v4:X5-r1-L07"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":150},"id":"v4:X5-r1-L107"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L113"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L125"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"PSEXESVC.exe"},"id":"v4:X5-r1-L131"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"NotSpam"},"id":"v4:X5-r1-L133"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":59},"id":"v4:X5-r1-L141"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-jump"]},"id":"v4:X5-r1-L151"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":600},"id":"v4:X5-r1-L157"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":19},"id":"v4:X5-r1-L177"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"056ba038b37ae98688ba1bb6d96495e8f388aa292dc05794726cbd7799d23f35"},"id":"v4:X5-r1-L187"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":3},"id":"v4:X5-r1-L194"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":49},"id":"v4:X5-r1-L195"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L198"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L201"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["unauthorized"]},"id":"v4:X5-r1-L203"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["4qs6v9m"]},"id":"v4:X5-r1-L209"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["4qs6v9m","k1pt7ez","kelseyq","taylorz"]},"id":"v4:X5-r1-L29"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"dp5hn"},"id":"v4:X5-r1-L33"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10g"},"id":"v4:X5-r1-L36"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":2},"id":"v4:X5-r1-L37"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X5-r1-L41"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"mechanteprune.zip"},"id":"v4:X5-r1-L43"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Domain Admins","Enterprise Admins"]},"id":"v4:X5-r1-L61"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":2},"id":"v4:X5-r1-L62"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-srv2016"},"id":"v4:X5-r1-L64"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-06-20T09:24:24Z"},"id":"v4:X5-r1-L76"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":450},"id":"v4:X5-r3-E256"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X5-r3-J258"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["ContosoADFSblatempcreds.ps1"]},"id":"v4:X55-r1-L03"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X55-r1-L09"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101"},"id":"v4:X55-r1-L102"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Mimik Emails - AlpineSkiHouse"},"id":"v4:X55-r1-L131"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"gsmith"},"id":"v4:X55-r1-L147"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"9BHfqRUT7Eygk7tG5dYAAA"},"id":"v4:X55-r1-L153"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["4qs6v9m"]},"id":"v4:X55-r1-L155"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"PGustavo-SimulandPolicy"},"id":"v4:X55-r1-L158"}
+{"answer":{"kind":"account","tolerance":null,"type":"list","value":["lirinbox@avoriaz.alpineskihouse.co","natalie.frost@avoriaz.alpineskihouse.co"]},"id":"v4:X55-r1-L159"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"cannot determine"},"id":"v4:X55-r1-L163"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["9BHfqRUT7Eygk7tG5dYAAA"]},"id":"v4:X55-r1-L171"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-07T00:01:43Z"},"id":"v4:X55-r1-L176"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"SimulandApp"},"id":"v4:X55-r1-L182"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["password"]},"id":"v4:X55-r1-L183"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Casandra Don t miss 1569-Con Event next month","Could you please do us a small favour?","Review meeting - important!"]},"id":"v4:X55-r1-L187"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"local"},"id":"v4:X55-r1-L189"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":1},"id":"v4:X55-r1-L211"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"f446421c2362ad0f391abb94d3bd1c2dfe0007ff7f6008d4f9a624eb2912de0c"},"id":"v4:X55-r1-L213"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"disabled and marked for deletion"},"id":"v4:X55-r1-L249"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"MsSense.exe"},"id":"v4:X55-r1-L257"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"delegated"},"id":"v4:X55-r1-L260"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Domain Admins"},"id":"v4:X55-r1-L31"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Directory Services replication"},"id":"v4:X55-r1-L49"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Invoke-SMBExec"},"id":"v4:X55-r1-L56"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"ServicePrincipal_ece2f1fc-e55e-469e-a1fc-b6d5281f3f0b"},"id":"v4:X55-r1-L68"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["AllPrincipals"]},"id":"v4:X55-r1-L81"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["u589"]},"id":"v4:X95-r1-L39"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X95-r1-L77"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"145.73.169.176"},"id":"v8.1:agentic_new_95_133:X133-r1-L02"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"141.140.28.204"},"id":"v8.1:agentic_v1:X166-r3-E22"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"QxwG4QnKIEKioGKEu2ZMAA"},"id":"v8.1:agentic_v1:X322-r1-L06"}
+{"answer":{"kind":"minutes","tolerance":1,"type":"number","value":3},"id":"v8.1:agentic_v1:X322-r3-J36"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-06-26T15:13:07Z"},"id":"v8.1:agentic_v1:X38-r1-L09"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["5.55.41.235","74.135.161.24"]},"id":"v8.1:agentic_v1:X55-r3-J30"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-07-17T11:01:49Z"},"id":"v8.1:agentic_v2c:X134-r1-L25"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alexjones"]},"id":"v8.1:agentic_v2c:X166-r1-L15"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"unredacted dba universal layer llc"},"id":"v8.1:agentic_v2c:X166-r3-E31"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevado-win11f-averyk","vnevado-win11f-cameronv"]},"id":"v8.1:agentic_v2c:X166-r3-E33"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"Az.Accounts.psd1"},"id":"v8.1:agentic_v2c:X322-r2-L70"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"39.186.48.160"},"id":"v8.1:agentic_v2c:X34-r1-L01"}
+{"answer":{"kind":"time","tolerance":0.5,"type":"timestamp","value":"2024-06-26T15:28:00"},"id":"v8.1:agentic_v2c:X34-r1-L19"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"39.186.48.160"},"id":"v8.1:agentic_v2c:X38-r2-L46"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"kv-netsec-alpineskihouse"},"id":"v8.1:agentic_v2c:X38-r3-E53"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"k1pt7ez"},"id":"v8.1:agentic_v2c:X39-r3-J92"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-srv2016"},"id":"v8.1:agentic_v2c:X5-r1-L11"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["k1pt7ez","taylorz"]},"id":"v8.1:agentic_v2c:X5-r2-L45"}
+{"answer":{"kind":"time","tolerance":120,"type":"timestamp","value":"2024-07-07T00:01:27"},"id":"v8.1:agentic_v2c:X55-r1-L09"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Mail.ReadWrite"},"id":"v8.1:agentic_v2c:X55-r1-L17"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101"},"id":"v8.1:agentic_v2c:X55-r2-L60"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-07-07T00:00:01Z"},"id":"v8.1:agentic_v2c:X55-r2-L73"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"12849"},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X133-r1-L23"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["66.144.135.84","77.56.37.75"]},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X133-r2-L27"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["c5d0d4f0-ee53-4efe-b431-fa8ec65a2730"]},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X95-r1-L20"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["desktop-tidi8s5"]},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X95-r2-L26"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"9e25305a-8a04-4bac-99c1-b6d65f59b0dd"},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X95-r2-L27"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"139.114.238.221"},"id":"v8.1:requalify_v1:Q-agentic_v1-X322-r3-J37"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-srv2016"]},"id":"v8.1:requalify_v1:Q-agentic_v1-X5-r1-L04"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"74.208.124.215"},"id":"v8.1:requalify_v1:Q-agentic_v1-X55-r1-L02"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-06T00:01:51.433828Z"},"id":"v8.1:requalify_v1:Q-agentic_v1-X55-r3-J29"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DtkD6LnMIEyGgczU7q8VAA"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X134-r2-L53"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"210083"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X134-r3-J79"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":7},"id":"v8.1:requalify_v1:Q-agentic_v2c-X166-r3-J38"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alexjones","u101"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X166-r3-J39"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"45.47.165.5"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X322-r1-L27"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"69.109.58.181"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X38-r2-L24"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["ac70d868-a130-4515-bce1-4984807b222d"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X39-r1-L30"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["136.28.31.26","197.154.78.240","94.93.14.22"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X39-r2-L59"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["9K-ndeqQhEa59odKPTn6AA","xMUXBtayBUmzDeL6b0j_AA","nKHEODPIlUKbfIi63SUmAQ","i0BVNbSP3U2PdG_Mcz49AA"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r1-L16"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"Midnight14.ps1"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r2-L47"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"119.36.50.193"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r2-L66"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"blacksmithsb.blob.core.windows.net"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r2-L74"}
+{"answer":{"kind":"domain","tolerance":null,"type":"set","value":["blacksmithsb.blob.core.windows.net","tbay-15.eastus.logic.azure.com"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r2-L80"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"7cb5ad2e-2982-45d5-bf7d-4516d1546d42"},"id":"v8.1:requalify_v1:Q-pilot_graph_v4-X133-r3-E15"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["SQLVM-backadm","backup-blatemp-credential"]},"id":"v8.1:salvage:X134-r3-E29"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101"},"id":"v8.1:salvage:X38-r1-L12"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xj47"},"id":"v4:X133-r1-L06"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["LiaP-AKS-Test"]},"id":"v4:X133-r1-L113"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"desktop-tidi8s5"},"id":"v4:X133-r1-L118"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X133-r1-L125"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"LiaP-AKS"},"id":"v4:X133-r1-L137"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["173.0.234.146","90.131.61.24"]},"id":"v4:X133-r1-L156"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"vault configuration"},"id":"v4:X133-r1-L159"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Forbidden"]},"id":"v4:X133-r1-L175"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X133-r1-L236"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["xj47","u121"]},"id":"v4:X133-r1-L240"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":2},"id":"v4:X133-r1-L241"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xj47"},"id":"v4:X133-r1-L28"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["LiaP-AKS","LiaP-AKS-Test"]},"id":"v4:X133-r1-L33"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"/subscriptions/de36226f-8fae-4230-8902-1e3195492ee3/resourceGroups/LiaPublicWebsite"},"id":"v4:X133-r1-L75"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X134-r1-L111"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-17T11:01:49.115408Z"},"id":"v4:X134-r1-L13"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"local"},"id":"v4:X134-r1-L161"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alyssat","connord","taylorz"]},"id":"v4:X134-r1-L163"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"2a01:e0a:1eb:7ea0:cae2:7086:8539:2998"},"id":"v4:X134-r1-L165"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X134-r1-L175"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"MFA_Demo_Exclusion"},"id":"v4:X134-r1-L19"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["u101: Administrator directly assigns user to access package"]},"id":"v4:X134-r1-L23"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["MoveToDeletedItems","Send"]},"id":"v4:X134-r1-L69"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Schedule"},"id":"v4:X166-r1-L101"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":2},"id":"v4:X166-r1-L159"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["cdyw58","lucasb","tony","xavierb"]},"id":"v4:X166-r1-L62"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Inbox","Sent Items"]},"id":"v4:X322-r1-L107"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"d56effea37054fd7aa0ef3e689e00a19"},"id":"v4:X322-r1-L115"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-08-01T12:32:45Z"},"id":"v4:X322-r1-L130"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Az.Accounts","Az.Storage"]},"id":"v4:X322-r1-L183"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"64.171.104.10"},"id":"v4:X322-r1-L19"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["filedeleted by runcommandextension.exe"]},"id":"v4:X322-r1-L35"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Contributor"},"id":"v4:X322-r1-L37"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"automation/Image003.jpg"},"id":"v4:X322-r1-L59"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"ntds.dit"},"id":"v4:X322-r1-L63"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"connect-azaccount -identity"},"id":"v4:X322-r1-L87"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["7a205f20-d283-4866-829c-ff57671122f1","b61844e2-49e3-45c4-a324-a1a444d92d44"]},"id":"v4:X34-r1-L151"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevadokeyvault/vnevado-dc-defender","vnevadokeyvault/vnevado-win10e-samuelf","vnevadokeyvault/vnevado-win10s-taylorz","vnevadokeyvault/vnevado-win10v-tgs2z"]},"id":"v4:X34-r1-L169"}
+{"answer":{"kind":"time","tolerance":30,"type":"timestamp","value":"2024-06-26T09:50:11Z"},"id":"v4:X34-r1-L176"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"(Attack) Run Orchestrator"},"id":"v4:X34-r1-L193"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X34-r1-L61"}
+{"answer":{"kind":"url","tolerance":null,"type":"entity","value":"https://m365ddemosharedassets.blob.core.windows.net/ressources/orchestrator/Orchestrator.ps1"},"id":"v4:X34-r1-L93"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"18e367b0-1326-4d2d-8f9a-079d8f521a00"},"id":"v4:X34-r3-J212"}
+{"answer":{"kind":"time","tolerance":5,"type":"timestamp","value":"2024-06-26T20:02:48Z"},"id":"v4:X38-r1-L06"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"29.127.61.218"},"id":"v4:X38-r1-L07"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"k1pt7ez"},"id":"v4:X39-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["AzureBastionSubnet","default","Hub","Hub-bastion","Hub-MB","HUB_vnevado","HUB-WAP","MB-HUB","vnevado_HUB","WAP-HUB"]},"id":"v4:X39-r1-L101"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["hkey_current_user\\s-1-5-21-1870156660-7534030218-135086563-1193\\software\\microsoft\\windows\\currentversion\\runonce"]},"id":"v4:X39-r1-L107"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DSInternals"},"id":"v4:X39-r1-L109"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"9a3c81e8eb960a0e9391b54f8e7eb186d0e1459974fa21238761df08e795eb8a"},"id":"v4:X39-r1-L112"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X39-r1-L119"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":162},"id":"v4:X39-r1-L123"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"ddeeedc8ab9ab3b90c2e36340d4674fda3b458c0afd7514735b2857f26b14c6d"},"id":"v4:X39-r1-L142"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X39-r1-L145"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevado-win10v:23008063"]},"id":"v4:X39-r1-L187"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":1},"id":"v4:X39-r1-L41"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"CachedInteractive"},"id":"v4:X39-r1-L49"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"AdminTicket.txt"},"id":"v4:X39-r1-L50"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X39-r1-L53"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"tmp6256.tmp.zip"},"id":"v4:X39-r1-L55"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"disabled"},"id":"v4:X39-r1-L58"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"kerberos::ptt"},"id":"v4:X39-r1-L81"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-06-27T14:45:04Z"},"id":"v4:X39-r1-L84"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10b"},"id":"v4:X39-r3-J241"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":602},"id":"v4:X5-r1-L109"}
+{"answer":{"kind":"domain","tolerance":null,"type":"set","value":["demovaultash.vault.azure.net"]},"id":"v4:X5-r1-L135"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L143"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":602},"id":"v4:X5-r1-L155"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":49},"id":"v4:X5-r1-L207"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L235"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-jump"]},"id":"v4:X5-r1-L245"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"SMB: FileModified, FileRenamed"},"id":"v4:X5-r1-L47"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-srv2016"},"id":"v4:X5-r1-L68"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["AXFR"]},"id":"v4:X5-r1-L89"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["GetCookies"]},"id":"v4:X5-r1-L97"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["local-blocked"]},"id":"v4:X5-r1-L99"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-06-20T09:23:00Z"},"id":"v4:X5-r3-E249"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-03T13:41:12.306636Z"},"id":"v4:X55-r1-L101"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":1},"id":"v4:X55-r1-L105"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"removePassword"},"id":"v4:X55-r1-L109"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["pbrooks"]},"id":"v4:X55-r1-L11"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["microsoft##wid"]},"id":"v4:X55-r1-L179"}
+{"answer":{"kind":"time","tolerance":null,"type":"set","value":["2024-07-02","2024-07-04","2024-07-06"]},"id":"v4:X55-r1-L180"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":10},"id":"v4:X55-r1-L188"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["pwilson"]},"id":"v4:X55-r1-L194"}
+{"answer":{"kind":"text","tolerance":null,"type":"list","value":["mail.readwrite: 1","password: 1"]},"id":"v4:X55-r1-L201"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"T1620"},"id":"v4:X55-r1-L205"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X55-r1-L221"}
+{"answer":{"kind":"time","tolerance":120,"type":"timestamp","value":"2024-07-07T11:46:25Z"},"id":"v4:X55-r1-L222"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["9BHfqRUT7Eygk7tG5dYAAA"]},"id":"v4:X55-r1-L223"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":3},"id":"v4:X55-r1-L226"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"application administrator (directory-wide)"},"id":"v4:X55-r1-L241"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Invoke-SMBExec"},"id":"v4:X55-r1-L248"}
+{"answer":{"kind":"text","tolerance":null,"type":"list","value":["0a7e5fd2-5c9f-4159-a470-6c940e9f21d7"]},"id":"v4:X55-r1-L269"}
+{"answer":{"kind":"count","tolerance":null,"type":"number","value":10},"id":"v4:X55-r1-L30"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["lirinbox@avoriaz.alpineskihouse.co","lxzqkm-nefovr@microsoft.com","natalie.frost@avoriaz.alpineskihouse.co","pbrooks@niseko.alpineskihouse.co"]},"id":"v4:X55-r1-L37"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Owner on LiaPublicWebsite","Contributor on LiaP-AKS"]},"id":"v4:X95-r1-L04"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":2},"id":"v4:X95-r1-L11"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"ESX Admins"},"id":"v4:X95-r1-L16"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["xj47","u121"]},"id":"v4:X95-r1-L30"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X95-r1-L33"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"singleFactorAuthentication"},"id":"v4:X95-r1-L43"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["script22.ps1","script25.ps1"]},"id":"v4:X95-r1-L56"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"jitnetworkaccesspolicies"},"id":"v4:X95-r1-L57"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xj47"},"id":"v4:X95-r1-L61"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"145.73.169.176"},"id":"v4:X95-r1-L65"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["key-shared-vh1tl/sqlvm-backadm","key-shared-vh1tl/backup-blatemp-credential"]},"id":"v8.1:agentic_new_95_133:X133-r1-L13"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"RunCommandExtension.exe"},"id":"v8.1:agentic_new_95_133:X95-r1-L16"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"<MRZP264MB23142878BD07D8AF502A40C892A82@MRZP264MB2314.FRAP264.PROD.OUTLOOK.COM>"},"id":"v8.1:agentic_v1:X166-r1-L15"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"connord"},"id":"v8.1:agentic_v1:X322-r1-L08"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"test.exe"},"id":"v8.1:agentic_v1:X322-r1-L13"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"hgJqsVaVQkWtfabE9D1qAA"},"id":"v8.1:agentic_v1:X322-r1-L18"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"www.micro.demo.antoinetest.ovh"},"id":"v8.1:agentic_v1:X322-r1-L22"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"202.205.215.225"},"id":"v8.1:agentic_v1:X322-r1-L24"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"explorer.exe"},"id":"v8.1:agentic_v1:X34-r1-L07"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"m365ddemostorage.blob.core.windows.net"},"id":"v8.1:agentic_v1:X34-r1-L09"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"m365ddemostorage.blob.core.windows.net"},"id":"v8.1:agentic_v1:X34-r3-J25"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"WINWORD.EXE"},"id":"v8.1:agentic_v1:X38-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Vallee Nevado"},"id":"v8.1:agentic_v1:X39-r1-L05"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"ticket.kirbi"},"id":"v8.1:agentic_v1:X39-r1-L06"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Vallee Nevado"]},"id":"v8.1:agentic_v1:X39-r1-L10"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["118.254.65.186"]},"id":"v8.1:agentic_v1:X39-r1-L16"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"harveyr"},"id":"v8.1:agentic_v1:X5-r1-L21"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vm000001"},"id":"v8.1:agentic_v1:X55-r1-L01"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"psexec.exe"},"id":"v8.1:agentic_v1:X55-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\Run-ExportADFSTokenSigninCert.2024-07-02_09_48_23"]},"id":"v8.1:agentic_v1:X55-r1-L10"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"4qs6v9m"},"id":"v8.1:agentic_v1:X55-r1-L16"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"4qs6v9m"},"id":"v8.1:agentic_v1:X55-r3-E22"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-dc"},"id":"v8.1:agentic_v1:X55-r3-E24"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"C:\\ProgramData\\ADFSTokenSigningCertificate.pfx"},"id":"v8.1:agentic_v1:X55-r3-E26"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"alyssat"},"id":"v8.1:agentic_v2c:X134-r1-L10"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"206264"},"id":"v8.1:agentic_v2c:X134-r1-L15"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["u101"]},"id":"v8.1:agentic_v2c:X134-r1-L18"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"224.93.83.63"},"id":"v8.1:agentic_v2c:X134-r2-L40"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"login.micro.demo.antoinetest.ovh"},"id":"v8.1:agentic_v2c:X134-r2-L41"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["254.241.243.229"]},"id":"v8.1:agentic_v2c:X134-r2-L71"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["gracey","isabellal"]},"id":"v8.1:agentic_v2c:X134-r3-E30"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alyssat","pwilson"]},"id":"v8.1:agentic_v2c:X134-r3-E77"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Re: Project status"},"id":"v8.1:agentic_v2c:X166-r1-L03"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Frantech Solutions"},"id":"v8.1:agentic_v2c:X166-r1-L07"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xzh_tqrwm"},"id":"v8.1:agentic_v2c:X166-r1-L13"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"defender"},"id":"v8.1:agentic_v2c:X166-r2-L70"}
+{"answer":{"kind":"text","tolerance":null,"type":"number","value":399532},"id":"v8.1:agentic_v2c:X166-r2-L82"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"172.33.118.200"},"id":"v8.1:agentic_v2c:X166-r3-E85"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"72.163.43.100"},"id":"v8.1:agentic_v2c:X166-r3-J53"}
+{"answer":{"kind":"account","tolerance":null,"type":"list","value":["defender","alexjones"]},"id":"v8.1:agentic_v2c:X166-r3-J87"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"raphaelt"},"id":"v8.1:agentic_v2c:X322-r1-L01"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"180.85.182.185"},"id":"v8.1:agentic_v2c:X322-r1-L03"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"ITCleanup"},"id":"v8.1:agentic_v2c:X322-r1-L05"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"168.38.50.3"},"id":"v8.1:agentic_v2c:X322-r1-L13"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["168.38.50.3"]},"id":"v8.1:agentic_v2c:X322-r2-L77"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-jump"},"id":"v8.1:agentic_v2c:X322-r2-L79"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vm000000"},"id":"v8.1:agentic_v2c:X322-r3-E91"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["124.91.8.90","172.58.61.35","177.61.62.10","180.85.182.185","232.44.122.183","95.78.124.52"]},"id":"v8.1:agentic_v2c:X322-r3-J38"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["taylorz","tgs2z"]},"id":"v8.1:agentic_v2c:X34-r1-L14"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"kv-netsec-alpineskihouse"},"id":"v8.1:agentic_v2c:X34-r1-L21"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-dc"},"id":"v8.1:agentic_v2c:X34-r1-L22"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["HKEY_CURRENT_USER\\S-1-5-21-1870156660-7534030218-135086563-1193\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce"]},"id":"v8.1:agentic_v2c:X34-r2-L44"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"csc.exe"},"id":"v8.1:agentic_v2c:X34-r2-L61"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win11a"},"id":"v8.1:agentic_v2c:X34-r2-L68"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"avoriaz-sql1"},"id":"v8.1:agentic_v2c:X34-r2-L69"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"pip-bastion-whmzgkcjeovje"},"id":"v8.1:agentic_v2c:X34-r2-L71"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"nathans"},"id":"v8.1:agentic_v2c:X34-r2-L77"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vm000001"},"id":"v8.1:agentic_v2c:X34-r3-E31"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"202.183.149.174"},"id":"v8.1:agentic_v2c:X34-r3-E33"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10s"},"id":"v8.1:agentic_v2c:X34-r3-E37"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"39.186.48.160"},"id":"v8.1:agentic_v2c:X34-r3-J39"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"kv-soc-ns"},"id":"v8.1:agentic_v2c:X34-r3-J41"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u163"},"id":"v8.1:agentic_v2c:X38-r1-L01"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"188.21.244.214"},"id":"v8.1:agentic_v2c:X38-r1-L09"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"65.233.23.156"},"id":"v8.1:agentic_v2c:X38-r2-L30"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"User1Password"},"id":"v8.1:agentic_v2c:X38-r2-L34"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"69.109.58.181"},"id":"v8.1:agentic_v2c:X38-r2-L39"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"kv-netsec-alpineskihouse"},"id":"v8.1:agentic_v2c:X38-r3-E51"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"adtoaadsyncserviceaccount"},"id":"v8.1:agentic_v2c:X39-r1-L04"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Microsoft Teams Services"},"id":"v8.1:agentic_v2c:X39-r1-L23"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Follow up - Here is your next Security 101 content"},"id":"v8.1:agentic_v2c:X39-r2-L51"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"46.53.128.133"},"id":"v8.1:agentic_v2c:X39-r2-L64"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"DomainDominance27.zip"},"id":"v8.1:agentic_v2c:X39-r2-L70"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"PowerSploit.psm1"},"id":"v8.1:agentic_v2c:X39-r2-L82"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10r"},"id":"v8.1:agentic_v2c:X39-r3-E57"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"65.233.23.156"},"id":"v8.1:agentic_v2c:X5-r1-L07"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"demovaultash.vault.azure.net"},"id":"v8.1:agentic_v2c:X5-r1-L19"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-win10r","vnevado-win10s"]},"id":"v8.1:agentic_v2c:X5-r1-L25"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"7accd179e8a6b2fc907e7e8d087c52a7f48084852724b03d25bebcada1acbca5"},"id":"v8.1:agentic_v2c:X5-r1-L29"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"0pm4injiht-jfvl43pvrn.app.highlights.guide"},"id":"v8.1:agentic_v2c:X5-r2-L53"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"PSEXESVC.exe"},"id":"v8.1:agentic_v2c:X5-r2-L54"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"znqx"},"id":"v8.1:agentic_v2c:X5-r2-L55"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"141.140.28.204"},"id":"v8.1:agentic_v2c:X5-r2-L71"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["taylorz","k1pt7ez","kelseyq","4qs6v9m"]},"id":"v8.1:agentic_v2c:X5-r2-L73"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-win10r","vnevado-win10s","vnevado-win11u"]},"id":"v8.1:agentic_v2c:X5-r3-E38"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"123.31.96.80"},"id":"v8.1:agentic_v2c:X5-r3-E56"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-jump"},"id":"v8.1:agentic_v2c:X5-r3-E90"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["desktop-81m46o8"]},"id":"v8.1:agentic_v2c:X55-r1-L02"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"ADFSTokenSigningCertificate.pfx"},"id":"v8.1:agentic_v2c:X55-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"PGustavo-SimulandPolicy"},"id":"v8.1:agentic_v2c:X55-r1-L08"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"Midnight14.ps1"},"id":"v8.1:agentic_v2c:X55-r1-L24"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Run-ExportADFSTokenSigninCert.2024-07-02_09_48_23"},"id":"v8.1:agentic_v2c:X55-r1-L27"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["2a01:e0a:19b:dea1:751a:866e:e17c:3e"]},"id":"v8.1:agentic_v2c:X55-r2-L54"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["u101","alexjones","xzh_tqrwm","xtzv31"]},"id":"v8.1:agentic_v2c:X55-r2-L55"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"211.232.36.142"},"id":"v8.1:agentic_v2c:X55-r2-L77"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"197.154.78.240"},"id":"v8.1:agentic_v2c:X55-r3-E33"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"5ee49bb1-b1b9-4fee-bf96-e09b5d2fa6ac"},"id":"v8.1:external_pilot:L11"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Inbox","Sent Items"]},"id":"v8.1:external_pilot:L29"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"a241b71a-69f7-4c23-9a39-0d6ef24972d8"},"id":"v8.1:external_pilot:L6"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["2a00:a041:1a41:700:b53f:8626:56ab:1ffb"]},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X133-r1-L21"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["key-shared-vh1tl/backup-blatemp-credential"]},"id":"v8.1:requalify_v1:Q-agentic_new_95_133-X95-r1-L06"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevadokeyvault/vnevado-dc-defender","vnevadokeyvault/vnevado-win10e-samuelf","vnevadokeyvault/vnevado-win10s-taylorz","vnevadokeyvault/vnevado-win10v-tgs2z","vnevadokeyvault/vnevado-win11a-nathans"]},"id":"v8.1:requalify_v1:Q-agentic_v1-X38-r1-L04"}
+{"answer":{"kind":"time","tolerance":null,"type":"timestamp","value":"2024-06-26T10:46:58.241Z"},"id":"v8.1:requalify_v1:Q-agentic_v1-X39-r1-L11"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-06-26T10:42:01.489503Z"},"id":"v8.1:requalify_v1:Q-agentic_v1-X39-r1-L14"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"RenamePowershell.ps1"},"id":"v8.1:requalify_v1:Q-agentic_v1-X55-r3-E25"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"amarutu technology ltd"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X134-r2-L54"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alyssat","connord","taylorz"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X134-r3-J82"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["399532"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X166-r2-L44"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101@a.alpineskihouse.co"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X166-r2-L64"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["unredacted dba universal layer llc"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X166-r2-L65"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Mimik Emails - AlpineSkiHouse"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X322-r1-L14"}
+{"answer":{"kind":"time","tolerance":0.001,"type":"timestamp","value":"2024-08-01T12:34:17.113681Z"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X322-r2-L83"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevadokeyvault/vnevado-dc-defender","vnevadokeyvault/vnevado-win10e-samuelf"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X34-r2-L46"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"172.33.118.200"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X34-r2-L51"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"dcade91e-b489-41a8-9d99-923272412a9a"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X34-r2-L66"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-06-26T13:17:17.932604Z"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X34-r2-L74"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["fac6800d-c7b0-4ce7-b0d5-764728570b7c","1676d9cf-b7df-4d3b-8bf0-ddbaa734cc7e"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X34-r2-L80"}
+{"answer":{"kind":"text","tolerance":null,"type":"number","value":400},"id":"v8.1:requalify_v1:Q-agentic_v2c-X38-r2-L37"}
+{"answer":{"kind":"time","tolerance":null,"type":"timestamp","value":"2024-06-26T15:13:07.298425Z"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X38-r3-J60"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"NetSess.exe"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X39-r1-L22"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"humw2135.zip"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X5-r2-L74"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["kelseyq@sydevps.m365dpoc.com"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X5-r2-L76"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"646e6312-7ae7-45b4-b0db-4c66ceb03639"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r2-L49"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DDLOXJDSQSNGMUKKFUXQ"},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r2-L78"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["182.251.17.82","74.208.124.215","70.46.106.173"]},"id":"v8.1:requalify_v1:Q-agentic_v2c-X55-r3-J39"}
+{"answer":{"kind":"time","tolerance":0.001,"type":"timestamp","value":"2024-07-18T09:45:15.703179Z"},"id":"v8.1:requalify_v1:Q-pilot_graph_v2-X133-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"MFA 3h exclusion"},"id":"v8.1:requalify_v1:Q-pilot_graph_v2-X133-r1-L10"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["400"]},"id":"v8.1:requalify_v1:Q-pilot_graph_v2-X38-r2-L13"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"0a23e9a6-dc3a-4e89-959e-fa9b4f7c3300"},"id":"v8.1:requalify_v1:Q-pilot_graph_v3-X133-r2-L14"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"vw209504032.calmglacier-9a3cf69c.northeurope.azurecontainerapps.io"},"id":"v8.1:requalify_v1_retry:Q-agentic_v2c-X5-r2-L47"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"MicrosoftDefenderForCloud-JITRule--617419649-1CE1DC79967B479C818C1EC15E09B62B"},"id":"v8.1:salvage:X133-r1-L15"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"8.89.230.34"},"id":"v8.1:salvage:X133-r2-L25"}
+{"answer":{"kind":"minutes","tolerance":1,"type":"number","value":9803},"id":"v8.1:salvage:X133-r3-J42"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101"},"id":"v8.1:salvage:X166-r3-E34"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u101"},"id":"v8.1:salvage:X55-r2-L45"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"LiaP-NEW-AKS"},"id":"v8.1:salvage:X95-r1-L19"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Azure VM Run Command"},"id":"v4:X133-r1-L09"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":1425},"id":"v4:X133-r1-L109"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"key-shared-vh1tl"},"id":"v4:X133-r1-L165"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X133-r1-L195"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"MsSense.exe"},"id":"v4:X133-r1-L53"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["xj47","u121"]},"id":"v4:X133-r1-L82"}
+{"answer":{"kind":"process","tolerance":null,"type":"set","value":["identity_helper.exe"]},"id":"v4:X134-r1-L12"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X134-r1-L47"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X134-r1-L61"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X166-r1-L03"}
+{"answer":{"kind":"ip","tolerance":null,"type":"set","value":["199.81.12.134"]},"id":"v4:X166-r1-L120"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"Microsoft.Tri.Sensor.exe"},"id":"v4:X166-r1-L165"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["account","bank statement","payment","transfer"]},"id":"v4:X166-r1-L181"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"AutoAdminLogon"},"id":"v4:X166-r1-L27"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":10},"id":"v4:X166-r1-L38"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["getlinkedinstatus","getmembergroups","licensedetails"]},"id":"v4:X166-r1-L91"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"646e6312-7ae7-45b4-b0db-4c66ceb03639"},"id":"v4:X322-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Microsoft.CPlat.Core.RunCommandWindows"},"id":"v4:X322-r1-L07"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["account","bank","iban","password","secret","transfer"]},"id":"v4:X322-r1-L09"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"OATH verification code"},"id":"v4:X322-r1-L113"}
+{"answer":{"kind":"text","tolerance":null,"type":"list","value":["test.exe: created, detected, deleted; execution not observed"]},"id":"v4:X322-r1-L169"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"ntdsutil.exe"},"id":"v4:X322-r1-L17"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"202.205.215.225"},"id":"v4:X322-r1-L31"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"1bfbefa4ff4d0df3ee0090b5079cf84ed2e8d5377ba5b7a30afd88367d57b9ff"},"id":"v4:X322-r1-L53"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"Microsoft.Management.Services.IntuneWindowsAgent.exe"},"id":"v4:X34-r1-L01"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"Firefox Setup 127.0.2.exe"},"id":"v4:X34-r1-L111"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X34-r1-L117"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"\\(attack) run orchestrator"},"id":"v4:X34-r1-L13"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"c:/users/samuelf/onedrive"},"id":"v4:X34-r1-L137"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Orchestrator.ps1"},"id":"v4:X34-r1-L21"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X34-r1-L38"}
+{"answer":{"kind":"count","tolerance":null,"type":"number","value":2},"id":"v4:X34-r1-L44"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"CachedInteractive"},"id":"v4:X38-r1-L01"}
+{"answer":{"kind":"url","tolerance":null,"type":"entity","value":"https://m365ddemosharedassets.blob.core.windows.net/ressources/orchestrator/Orchestrator.ps1"},"id":"v4:X38-r1-L19"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"m365ddemosharedassets.blob.core.windows.net"},"id":"v4:X38-r1-L31"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"cookie_exporter.exe"},"id":"v4:X38-r1-L43"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["fk8mq","lucasb"]},"id":"v4:X39-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Vallee Nevado"]},"id":"v4:X39-r1-L11"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"NetSess.exe"},"id":"v4:X39-r1-L115"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"cc412fa9090ef47fe1329a9703bbcdae480fa267b746cc034f8cf118b185e26f"},"id":"v4:X39-r1-L131"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":false},"id":"v4:X39-r1-L136"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevado-win10b|37238612"]},"id":"v4:X39-r1-L146"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"vnevado-win10b:37238612"},"id":"v4:X39-r1-L151"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Orchestrator.ps1"]},"id":"v4:X39-r1-L19"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10b"},"id":"v4:X39-r1-L200"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"0a42a099-fee4-4273-a38c-08dc96927828"},"id":"v4:X39-r1-L202"}
+{"answer":{"kind":"time","tolerance":5,"type":"timestamp","value":"2024-06-27T14:44:52Z"},"id":"v4:X39-r1-L218"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-dc","vnevado-win10b"]},"id":"v4:X39-r1-L35"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":8},"id":"v4:X39-r1-L83"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":11},"id":"v4:X39-r1-L91"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L03"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-jump"]},"id":"v4:X5-r1-L05"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10v"},"id":"v4:X5-r1-L10"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":4},"id":"v4:X5-r1-L101"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X5-r1-L115"}
+{"answer":{"kind":"file","tolerance":null,"type":"set","value":["chylocaulous.zip.lockbit","feldspars.xls.lockbit.lockbit"]},"id":"v4:X5-r1-L147"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":151},"id":"v4:X5-r1-L160"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-jump"},"id":"v4:X5-r1-L173"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-srv2016"]},"id":"v4:X5-r1-L181"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X5-r1-L221"}
+{"answer":{"kind":"file","tolerance":null,"type":"set","value":["blushy.lob","calorifacient.zip","challahs.lob","dependably.txt","dispensated.zip","essoiner.7z","galactosemic.lob","lexouflagic.txt"]},"id":"v4:X5-r1-L27"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["fk8mq"]},"id":"v4:X5-r1-L49"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":3},"id":"v4:X5-r1-L66"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Orchestrator.ps1"},"id":"v4:X5-r1-L79"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X5-r3-E254"}
+{"answer":{"kind":"domain","tolerance":null,"type":"set","value":["blacksmithsb.blob.core.windows.net"]},"id":"v4:X55-r1-L01"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-07T00:01:27.257647Z"},"id":"v4:X55-r1-L05"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"fc8a6160c6ff797eb4b22e375140c7e51984d9fb82d421eff422ba1a26e213d9"},"id":"v4:X55-r1-L107"}
+{"answer":{"kind":"time","tolerance":null,"type":"set","value":["2024-07-03","2024-07-05","2024-07-07"]},"id":"v4:X55-r1-L137"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":3},"id":"v4:X55-r1-L144"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":6612},"id":"v4:X55-r1-L15"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":6498160},"id":"v4:X55-r1-L162"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["MICROSOFT##WID","CN=3786ba79-8720-431f-8d7b-aaababde44f5,CN=ADFS,CN=Microsoft,CN=Program Data,DC=internal,DC=niseko,DC=alpineskihouse,DC=co"]},"id":"v4:X55-r1-L17"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Enterprise Credential Data","Local Credential Data"]},"id":"v4:X55-r1-L175"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"resourceapplicationid"},"id":"v4:X55-r1-L177"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"cannot determine"},"id":"v4:X55-r1-L197"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"mb-winclient"},"id":"v4:X55-r1-L22"}
+{"answer":{"kind":"minutes","tolerance":0.05,"type":"number","value":14.7},"id":"v4:X55-r1-L23"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Inbox","Sent Items"]},"id":"v4:X55-r1-L230"}
+{"answer":{"kind":"text","tolerance":null,"type":"list","value":["SimuLand2023_UQAEu"]},"id":"v4:X55-r1-L253"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"CN=Domain Admins,CN=Users,DC=internal,DC=niseko,DC=alpineskihouse,DC=co"},"id":"v4:X55-r1-L32"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"cannot determine"},"id":"v4:X55-r1-L41"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Application Administrator: Microsoft Graph -> tenant-wide"},"id":"v4:X55-r1-L47"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Delegated Mail.ReadWrite"},"id":"v4:X55-r1-L63"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X55-r1-L65"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":6},"id":"v4:X55-r1-L66"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"outlookdiagnostics.azureedge.net"},"id":"v4:X55-r1-L90"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":false},"id":"v4:X55-r3-E276"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X95-r1-L17"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"desktop-tidi8s5"},"id":"v4:X95-r1-L36"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"330"},"id":"v8.1:agentic_v1:X322-r3-E26"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"$RDRI4DS.exe"},"id":"v8.1:agentic_v1:X34-r3-E23"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"1bfbefa4ff4d0df3ee0090b5079cf84ed2e8d5377ba5b7a30afd88367d57b9ff"},"id":"v8.1:agentic_v2c:X322-r2-L46"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"251"},"id":"v8.1:agentic_v2c:X322-r2-L74"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"C:\\Users\\samuelf\\OneDrive - (new) AlpineSkiHouse\\Desktop"},"id":"v8.1:agentic_v2c:X34-r1-L15"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"wt.exe"},"id":"v8.1:agentic_v2c:X34-r2-L43"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"46.53.128.133"},"id":"v8.1:agentic_v2c:X34-r3-E52"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"a1fddd460edd35ed449d32cc43bc15675c48a314a6fa5fb158e3bc4fea460be1"},"id":"v8.1:agentic_v2c:X38-r1-L05"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u120"},"id":"v8.1:agentic_v2c:X39-r2-L60"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["4qs6v9m","k1pt7ez","taylorz"]},"id":"v8.1:agentic_v2c:X5-r1-L09"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"harveyr@vnevado.alpineskihouse.co"},"id":"v8.1:agentic_v2c:X5-r1-L23"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"2f1e83c37734a8dfdc535fa51d1140e0a9911adb55687d582e0e539d901d9cb5"},"id":"v8.1:agentic_v2c:X5-r1-L30"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alexjones","u101"]},"id":"v8.1:agentic_v2c:X5-r3-E58"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":8},"id":"v8.1:agentic_v2c:X55-r1-L01"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"87f8f091-eb63-4a7a-bbe5-8401de02c442"},"id":"v8.1:external_pilot:L3"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevado-win11t","vnevado-win11u"]},"id":"v8.1:external_pilot:L33"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"NISEKO\\gsmith"},"id":"v8.1:external_pilot:L36"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"5ee49bb1-b1b9-4fee-bf96-e09b5d2fa6ac"},"id":"v8.1:external_pilot:L5"}
+{"answer":{"kind":"text","tolerance":null,"type":"number","value":1671},"id":"v8.1:salvage:X39-r2-L54"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["u121@a.alpineskihouse.co | SQLVM-backadm","u121@a.alpineskihouse.co | backup-blatemp-credential"]},"id":"v4:X133-r1-L87"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Deleted Items"},"id":"v4:X134-r1-L26"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["vnevadokeyvault/vnevado-win11f-averyk","vnevadokeyvault/vnevado-win11f-cameronv"]},"id":"v4:X166-r1-L125"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Deleted Items"},"id":"v4:X166-r1-L16"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":"cannot determine"},"id":"v4:X166-r1-L77"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win11a"},"id":"v4:X322-r1-L111"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"e022dd3c5f63484b59bfcf722e029582574814018d2633bd8eb5621465300665"},"id":"v4:X322-r1-L127"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-06-26T13:17:47Z"},"id":"v4:X34-r1-L06"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"run dialog"},"id":"v4:X34-r1-L115"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"d77be87f-7965-4079-9fab-d66a7bf58c6c"},"id":"v4:X34-r1-L148"}
+{"answer":{"kind":"url","tolerance":null,"type":"entity","value":"https://valleenevado-my.sharepoint.com/personal/samuelf_vnevado_alpineskihouse_co/Documents/Desktop/WinATP-Intro-Backdoor.exe"},"id":"v4:X34-r1-L33"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"samuelf, Medium, TokenElevationTypeLimited"},"id":"v4:X34-r1-L46"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"RemoteInteractive"},"id":"v4:X34-r1-L91"}
+{"answer":{"accepted":["local","console"],"kind":"text","tolerance":null,"type":"entity","value":"local"},"id":"v4:X38-r1-L21"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["8f3c1aca-cf37-4a71-4f6b-08dc95fe1136"]},"id":"v4:X39-r1-L106"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Directory Services replication"},"id":"v4:X39-r1-L157"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"sensor upgrade"},"id":"v4:X39-r1-L159"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-06-27T14:44:52Z"},"id":"v4:X39-r1-L174"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"vnevado-win10v:23035573"},"id":"v4:X39-r1-L177"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["kyleg"]},"id":"v4:X39-r1-L181"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":true},"id":"v4:X39-r1-L65"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"success"},"id":"v4:X39-r1-L77"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"InvalidUserNameOrPassword"},"id":"v4:X39-r1-L93"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10s"},"id":"v4:X5-r1-L140"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-srv2016"},"id":"v4:X5-r1-L15"}
+{"answer":{"kind":"time","tolerance":null,"type":"timestamp","value":"2024-06-20T09:11:02Z"},"id":"v4:X5-r1-L161"}
+{"answer":{"kind":"count","tolerance":3,"type":"number","value":151},"id":"v4:X5-r1-L168"}
+{"answer":{"kind":"host","tolerance":null,"type":"entity","value":"vnevado-win10g"},"id":"v4:X5-r1-L26"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"cannot determine"},"id":"v4:X5-r1-L74"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"AsrPsexecWmiChildProcessBlocked"},"id":"v4:X5-r1-L98"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"C:\\Users\\bjenkins\\Downloads\\Midnight14\\Midnight14.ps1"},"id":"v4:X55-r1-L10"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"santiago"},"id":"v4:X55-r1-L119"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"0a7e5fd2-5c9f-4159-a470-6c940e9f21d7"},"id":"v4:X55-r1-L133"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"mb-winclient|29637424"},"id":"v4:X55-r1-L161"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"GET /v1.0/me/messages"},"id":"v4:X55-r1-L164"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["bjenkins"]},"id":"v4:X55-r1-L167"}
+{"answer":{"kind":"time","tolerance":60,"type":"timestamp","value":"2024-07-03T13:26:30Z"},"id":"v4:X55-r1-L238"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Midnight Blizzard Simuland App consent"},"id":"v4:X55-r1-L239"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-03T13:40:56.599528Z"},"id":"v4:X55-r1-L29"}
+{"answer":{"kind":"domain","tolerance":null,"type":"set","value":["raw.githubusercontent.com","tbay-15.eastus.logic.azure.com"]},"id":"v4:X55-r1-L33"}
+{"answer":{"kind":"domain","tolerance":null,"type":"set","value":["blacksmithsb.blob.core.windows.net","tbay-15.eastus.logic.azure.com"]},"id":"v4:X55-r1-L53"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"2caf54ab-8ae6-4292-a500-4f9b474d2566"},"id":"v4:X55-r1-L97"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["75181169","76940149"]},"id":"v8.1:agentic_v1:X5-r1-L09"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"u121"},"id":"v8.1:agentic_v2c:X134-r3-E31"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"waagent"},"id":"v8.1:agentic_v2c:X166-r1-L25"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["399532"]},"id":"v8.1:agentic_v2c:X166-r2-L42"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"ITCleanup"},"id":"v8.1:agentic_v2c:X166-r2-L45"}
+{"answer":{"kind":"time","tolerance":1,"type":"timestamp","value":"2024-07-01T08:06:06Z"},"id":"v8.1:agentic_v2c:X166-r2-L68"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"20.209.0.193"},"id":"v8.1:agentic_v2c:X166-r3-E30"}
+{"answer":{"kind":"text","tolerance":null,"type":"number","value":53667},"id":"v8.1:agentic_v2c:X166-r3-E49"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"www.micro.demo.antoinetest.ovh"},"id":"v8.1:agentic_v2c:X322-r2-L76"}
+{"answer":{"kind":"host","tolerance":null,"type":"set","value":["vnevado-win10s","vnevado-win10v"]},"id":"v8.1:agentic_v2c:X34-r1-L26"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Safari/537.36 Edge/12.246"},"id":"v8.1:agentic_v2c:X34-r3-E87"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Global Administrator"},"id":"v8.1:agentic_v2c:X38-r3-E57"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"1c58e29c25b4065893dd4fbb6ed27bd8a04828a30396d581d7c641d21e910dc8"},"id":"v8.1:agentic_v2c:X39-r2-L45"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"tbay-15.eastus.logic.azure.com"},"id":"v8.1:external_pilot:L1"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"ddeeedc8ab9ab3b90c2e36340d4674fda3b458c0afd7514735b2857f26b14c6d"},"id":"v8.1:salvage:X39-r2-L50"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Batch"},"id":"v8.1:salvage:X5-r1-L04"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"nothing to hide"},"id":"v8.1:salvage:X95-r1-L17"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":301},"id":"80353ce68629a5882ac9026b84b6c1fe198ecfa6873c97cc13de733aea20d611"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"fk8mq"},"id":"abba2e54ff7e068bbed665204f8fd2cb7228b282c03d145213b76ac17044c3e9"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"MicrosoftEdgeUpdate.exe"},"id":"859f05eda747c027ccbcd366562fded8b7563cb603ca535ebd8998ecdbedc6b3"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"fk8mq"},"id":"5a99de4dad348a138295a691a76b8f75035868091a73abd5bd4c7712fe19897b"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DSInternals"},"id":"4a86cc585211c1699318c5fbc282d5b190be8761aba617f95c02b02082299f9f"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"blacksmithsb.blob.core.windows.net"},"id":"c11c2d640cffa43cf1682194c837de8332e9fe80c970816ffb5a84522bc798b4"}
+{"answer":{"kind":"process","tolerance":null,"type":"entity","value":"MicrosoftEdgeUpdate.exe"},"id":"6a954f5a007396539f902bb104f0253a826274cca89c09c4669c582e0ce3ec40"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"fk8mq"},"id":"298efa05511e4d136513db7a82ec6c9b69ce2532125a739644226ea9ee599d9d"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"C:\\M365DAttack\\Admin-Tickets"},"id":"843b9f454645ccc2ed48d38a2ff4de501b47e48e836051560ad919fbf14aef7c"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"AdminTicket.txt"},"id":"0495249121aa9595196f13f0b2d67987f037556c1bc13f821748e75050955200"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Vallee Nevado"},"id":"ced61c3c2b66ed0a888e8c76c2916593ea38cc8d1638da5b4580fde9d1a46f5c"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"lucasb"},"id":"64562d22232e12ea656308111c4e4c8170e38b35d4c6b33e09dc1554a8b51bce"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"ticket.kirbi"},"id":"64775e39331c55cf6f254bb1d8b14648b69b98ff6995e5fd295212927809fc6a"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"VirTool:MSIL/Kekeo.C"},"id":"cd7526c08c790040ac73fef1b5bb8f87d32dedb2943b24bb469497451edf7cf5"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"DDLOXJDSQSNGMUKKFUXQ"},"id":"066f61c93161f257a66eae2e5c2529cd6ff5afae81ca7e76e3f355da78f43234"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"raphaelt"},"id":"6deb7ab868d080f63e479b108aca753184d4f318382bb4095c4390281e5007e4"}
+{"answer":{"kind":"yesno","tolerance":null,"type":"bool","value":false},"id":"ddd3be6a21a1d5cc06234f5390065d430fd4eace81bcca2704ea855436851188"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"ticket.kirbi"},"id":"05d29db4aaf509635864cdf07f48d5ea2216ed8d54662a105e70c4b81ec4d517"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"dcade91e-b489-41a8-9d99-923272412a9a_1.zip"},"id":"1792c9ed3f6c674d6f4cc889ff334ec876311139405e2332188ef677cce996ce"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"ccb7b56cba2307597e84f2f2eb5eea3cab72dfd9c362528f4639df7e17aa38b4"},"id":"044a72b08167d7783e6662620ae782942928890c2063022090ba8206e6e05764"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"RunCommandExtension.exe"},"id":"1a3212dbec1a59ead4f633712ae40625442882804b9adb47579d4059e7573614"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Schedule"},"id":"32893cc445907e65ac23f546bdcfc41f070150b5e83b4189edaa78d270616994"}
+{"answer":{"kind":"hash","tolerance":null,"type":"set","value":["9a3c81e8eb960a0e9391b54f8e7eb186d0e1459974fa21238761df08e795eb8a"]},"id":"ce71013aa53c8588a00c8bed6309759295a51c63c491f50b8d92ecd8fc601d82"}
+{"answer":{"kind":"time","tolerance":0,"type":"number","value":33},"id":"4150adad7a4b4c575171e00f8280c95be6c72e28618db796bd8462ab4215953f"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"dcade91e-b489-41a8-9d99-923272412a9a_1.zip"},"id":"605e1d360d50e7d6ca5b885e92266ac0204cb92cb7a71e31574e2343749cb0d8"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"69.109.58.181"},"id":"cc8b269f0d7067e8ee916cabef693e7c89eaaecf071ec5eee141b5f3858e89b5"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"ticket.kirbi"},"id":"3f3ce6235df45e9aba8cc7caf9b8a55ea762673f4260bc997c0258a461d2f830"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xj47@vnevado.alpineskihouse.co"},"id":"8d470412ec0ab7a7cb11a0770a976095b43feca64a64560c48eaa847f90e7420"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"CachedInteractive"},"id":"1b5640470e0e0cbc4392245a05936c86050b8d9787e11c4345b1303460d7ea76"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"NetSess.exe"},"id":"5e431309d978a89ad044b89be6cefcec1cb213b051d125b6a75f830366fd80f1"}
+{"answer":{"kind":"minutes","tolerance":0,"type":"number","value":77},"id":"a346f150199e15037c5925ef1cc7aae5cad71bc336790bd7dc1e7c7815ef81d5"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Schedule"},"id":"6fc0af4ecae74f868308175640adbb21316deb14f11810449e8f1e6ba263f2e9"}
+{"answer":{"kind":"domain","tolerance":null,"type":"entity","value":"oneocsp.microsoft.com"},"id":"a5c84fa34c38e61068a1f59a6ccbedef9725d9941225e594e101774745aad17f"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"RunCommandExtension.exe"},"id":"a643c197c97890ab971a8a33e9bdd78bad6866f33cd741cd6dc6244c1c86208a"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"CXEDemoShared.dll"},"id":"7eb0160bfa4b5b2c152c98bbc33e71324f8e668bf6aa1cb9c4acfd7009391283"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"RunCommandExtension.exe"},"id":"682ce0fcd2ccb5adfacd0566ab77db9101a20a294a2aaad828d3d70cb257f015"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"CXEDemoShared.dll"},"id":"d0011c4d3fe427ce3675d2adf8707a8b80ac1a8c2233dfac89cea6ad07e960e4"}
+{"answer":{"kind":"count","tolerance":0,"type":"number","value":527},"id":"f93d9bcfe2abd7d95ebc2457077d02cb5ebf352ae4569360758b3c229bf3c575"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"RunMRU"},"id":"492ad6099114162593f41c287dd6c8dcdffb37400544bcb1b81c4f65d4ceff86"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xavierb"},"id":"74b80003ec38a47f36718c20121732b7461819baac881d2fec693dd058f2cee0"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"C:\\Users\\taylorz"},"id":"b7f004af5b8b1cf1ddf99ecaf9542286b25dfbf1c2d4f4b16163082dd7ad18a9"}
+{"answer":{"kind":"account","tolerance":null,"type":"entity","value":"xavierb"},"id":"8c81587a1e2ea9e139f76b1d44ba95cd7987f28de915f94fde852e5977fb1cf4"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"mechanteprune.zip"},"id":"aafaddffffdad11118ab9b324f48d824545ea9d01be68d40e1cd29fe176eccc0"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"1202962c901f9213c9363a0f5c11ef78ecffc1558e5f842904946246e266d578"},"id":"a6d0d0516cd85366fb4f8ac7ced054f6197d562cfa1b2b2301290c124b9952af"}
+{"answer":{"kind":"ip","tolerance":null,"type":"entity","value":"172.33.118.200"},"id":"6450fa00bc6e2628c751b3bd2ca15df6c7851664c73474b8fa78051a18b49a1d"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"cc14df781475ef0f3f2c441d03a622ea67cd86967526f8758ead6f45174db78e"},"id":"58c814902c66f40ad8bc05a9e1c9c6c67188270a91575ec68119c6cb5ef8b2ab"}
+{"answer":{"kind":"text","tolerance":null,"type":"set","value":["Domain Admins","Enterprise Admins"]},"id":"ed398a4398a6f2b3f7559f4cf7d8ff7c868f00e977264582758bab6c0f6cbaa8"}
+{"answer":{"kind":"file","tolerance":null,"type":"entity","value":"\\\\vnevado-dc\\ADMIN$\\PSEXESVC.exe"},"id":"073dbddd2f44796ef2125bfef681a6d858237d6e8011b1f30606706d6bdacf33"}
+{"answer":{"kind":"account","tolerance":null,"type":"set","value":["alyssat","connord"]},"id":"bc02e075a2132a6614482774964273836c912ed3e1ac6c6c0622bda030e905ca"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"Schedule"},"id":"8e0c94eaf809a9877afaa89dbf81f89ac17f0a779dba07ee1ff4be47716d74bd"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"8962867047c190222d96db60e6020052767f6747a60275283ec0e38bd45fe6d9"},"id":"04c4eb7d46f430e20d75e9e8626df48efcdf0ee3453a4b3ccfc5f0a7f81f4cd5"}
+{"answer":{"kind":"text","tolerance":null,"type":"entity","value":"646e6312-7ae7-45b4-b0db-4c66ceb03639"},"id":"412b85652c563ca86c32ec9c3a128a595945eba6d3a738a18f583819b9c6169b"}
+{"answer":{"kind":"url","tolerance":null,"type":"entity","value":"https://m365ddemosharedassets.blob.core.windows.net/ressources/orchestrator/Orchestrator.ps1"},"id":"b789e795be4ea44d49cb730bd30e79a32f43cb5b19fcb683e94baa27a740d723"}
+{"answer":{"kind":"hash","tolerance":null,"type":"entity","value":"f9ea565b999ac996bb7d4ad10c5d9a8677dc28456b6dc10df2ba8bcb57832a54"},"id":"62475081c5adaf72d7eb48336b1ab6baf5ce9764b9b4c595cc76a42081d9236d"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"command_count","tolerance":0.0,"units":"distinct command strings"},"value":8},"id":"preprod-v1-incident-133-44","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"distinct_message_count","tolerance":0.0,"units":"messages"},"value":5},"id":"preprod-v1-incident-166-37","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_observation_count","tolerance":0.0,"units":"observations"},"value":2},"id":"preprod-v1-incident-166-70","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"distinct_signin_ids","tolerance":0.0,"units":"sign-in IDs"},"value":3},"id":"preprod-v1-incident-322-04","revision_id":"r2"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_observation_count","tolerance":0.0,"units":"observations"},"value":7},"id":"preprod-v1-incident-322-18","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"utc_timestamp_strings","tolerance":0.0,"units":null},"value":["2024-06-26 12:50:09.855886+00"]},"id":"preprod-v1-incident-34-61","revision_id":"r1"}
+{"answer":{"format":{"kind":"timestamp","normalization":"exact","semantic_kind":"scheduled_task_update_event_time","tolerance":0.0,"units":"seconds"},"value":"2024-06-26T15:28:05.075017+00:00"},"id":"preprod-v1-incident-36-04","revision_id":"r1"}
+{"answer":{"format":{"kind":"ordered_list","normalization":"exact","semantic_kind":"powershell_command_observation_sequence","tolerance":0.0,"units":null},"value":["is","rm","Invoke-RestMethod","Invoke-RestMethod","rm","$return"]},"id":"preprod-v1-incident-36-06","revision_id":"r1"}
+{"answer":{"format":{"kind":"ordered_list","normalization":"exact","semantic_kind":"registry_value_name","tolerance":0.0,"units":null},"value":["Type","Start","ErrorControl","WOW64"]},"id":"preprod-v1-incident-36-35","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"process_command_line","tolerance":0.0,"units":null},"value":["\"OfficeClickToRun.exe\" /service"]},"id":"preprod-v1-incident-38-21","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_observation_count","tolerance":0.0,"units":"observations"},"value":2},"id":"preprod-v1-incident-38-23","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"tls_server_name","tolerance":0.0,"units":null},"value":["eu-v20.events.data.microsoft.com","v20.events.data.microsoft.com"]},"id":"preprod-v1-incident-5-29","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"dns_answer_string","tolerance":0.0,"units":null},"value":["208.207.169.139","eu.events.data.trafficmanager.net","onedscolprdweu08.westeurope.cloudapp.azure.com"]},"id":"preprod-v1-incident-5-36","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"ldap_search_filter","tolerance":0.0,"units":null},"value":["(&(objectCategory=user)(memberOf=CN=Domain Admins,CN=Users,DC=internal,DC=niseko,DC=alpineskihouse,DC=co))"]},"id":"preprod-v1-incident-55-05","revision_id":"r2"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"process_command_line","tolerance":0.0,"units":null},"value":["\"powershell.exe\" Start-Process powershell -verb runas -ArgumentList \"C:\\Script\\ldaprequest.ps1\"  ","\"powershell.exe\" Start-Process powershell -verb runas -ArgumentList \"C:\\Script\\ContosoADFSblatempcreds.ps1\"  "]},"id":"preprod-v1-incident-55-14","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"access_mask","tolerance":0.0,"units":"bitmask"},"value":4112},"id":"preprod-v1-incident-55-15","revision_id":"r2"}
+{"answer":{"format":{"kind":"ordered_list","normalization":"exact","semantic_kind":"powershell_command","tolerance":0.0,"units":null},"value":["Invoke-Expression","Invoke-Command","Invoke-MemoryFreeLibrary","Invoke-SMBExec"]},"id":"preprod-v1-incident-55-17","revision_id":"r1"}
+{"answer":{"format":{"kind":"ordered_list","normalization":"exact","semantic_kind":"process_command_line","tolerance":0.0,"units":null},"value":["\"powershell.exe\" -noexit -command Set-Location -literalPath 'C:\\Users\\bjenkins\\Downloads\\Midnight14'","\"powershell.exe\" C:\\Script\\ContosoADFSblatempcreds.ps1 "]},"id":"preprod-v1-incident-55-41","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"user_principal_name","tolerance":0.0,"units":null},"value":["samuelf@vnevado.alpineskihouse.co"]},"id":"preprod-v1-tenant-110","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":15},"id":"preprod-v1-tenant-150","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":48},"id":"preprod-v1-tenant-163","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":4},"id":"preprod-v1-tenant-172","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":2},"id":"preprod-v1-tenant-184","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"signed_source_record_count_difference","tolerance":0.0,"units":"records"},"value":59},"id":"preprod-v1-tenant-185","revision_id":"r3"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"recorded_output_count","tolerance":0.0,"units":"records"},"value":1663},"id":"preprod-v1-tenant-186","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"utc_timestamp","tolerance":0.0,"units":null},"value":["2024-06-26T11:01:34.252093+00:00"]},"id":"preprod-v1-tenant-195","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"application_display_name","tolerance":0.0,"units":null},"value":["Microsoft 365 Security and Compliance Center"]},"id":"preprod-v1-tenant-216","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"bastion_session_count","tolerance":0.0,"units":"sessions"},"value":4},"id":"preprod-v1-tenant-24","revision_id":"r4"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"service_command","tolerance":0.0,"units":null},"value":["\"C:\\Packages\\Plugins\\Microsoft.EnterpriseCloud.Monitoring.MicrosoftMonitoringAgent\\1.0.18076.0\\MMAExtensionHeartbeatService.exe\""]},"id":"preprod-v1-tenant-279","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"authentication_method_combination","tolerance":0.0,"units":null},"value":["DeviceBasedPush","FederatedMultiFactor","HardwareOath, FederatedSingleFactor","MicrosoftAuthenticatorPush, FederatedSingleFactor","Password, HardwareOath","Password, MicrosoftAuthenticatorPush","Password, Sms","Password, SoftwareOath","Password, Voice","Sms, FederatedSingleFactor","SoftwareOath, FederatedSingleFactor","TemporaryAccessPassMultiUse","TemporaryAccessPassOneTime","Voice, FederatedSingleFactor"]},"id":"preprod-v1-tenant-304","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":1},"id":"preprod-v1-tenant-35","revision_id":"r2"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":6},"id":"preprod-v1-tenant-373","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":1},"id":"preprod-v1-tenant-419","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"folder_path","tolerance":0.0,"units":null},"value":["\\Tasks"]},"id":"preprod-v1-tenant-428","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"destination_pair_count","tolerance":0.0,"units":"pairs"},"value":8},"id":"preprod-v1-tenant-456","revision_id":"r1.combined-start01.bounded-proof-note01"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"distinct_computer_object_guid_count","tolerance":0.0,"units":"computer objects"},"value":7},"id":"preprod-v1-tenant-49","revision_id":"r2"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":23},"id":"preprod-v1-tenant-506","revision_id":"r1.combined01"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":24},"id":"preprod-v1-tenant-518","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":2},"id":"preprod-v1-tenant-522","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":3},"id":"preprod-v1-tenant-524","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"registry_key","tolerance":0.0,"units":null},"value":["HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\SystemCertificates\\Windows Live ID Token Issuer\\Certificates\\2C85006A1A028BCC349DF23C474724C055FDE8B6","HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\SystemCertificates\\Windows Live ID Token Issuer\\Certificates\\B68D8F953E551914324E557E6164D68B9926650C"]},"id":"preprod-v1-tenant-531","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":5},"id":"preprod-v1-tenant-550","revision_id":"r1.native-scope550"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":3},"id":"preprod-v1-tenant-610","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":5},"id":"preprod-v1-tenant-67","revision_id":"r1"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"process_command_line","tolerance":0.0,"units":null},"value":["\"powershell.exe\" -noexit -command Set-Location -literalPath 'C:\\Users\\bjenkins\\Downloads\\Midnight14'","\"powershell.exe\" C:\\Script\\ContosoADFSblatempcreds.ps1 "]},"id":"preprod-v1-tenant-72","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":8},"id":"preprod-v1-tenant-74","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"source_record_count","tolerance":0.0,"units":"records"},"value":2},"id":"preprod-v1-tenant-76","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"distinct_source_port_count","tolerance":0.0,"units":"port numbers"},"value":8},"id":"preprod-v1-tenant-78","revision_id":"r2"}
+{"answer":{"format":{"kind":"set","normalization":"exact","semantic_kind":"process_command_line","tolerance":0.0,"units":null},"value":["\"powershell.exe\" Start-Process powershell -verb runas -ArgumentList \"C:\\Script\\ContosoADFSblatempcreds.ps1\"  "]},"id":"preprod-v1-tenant-85","revision_id":"r1"}
+{"answer":{"format":{"kind":"number","normalization":"exact","semantic_kind":"maximum_concurrent_sessions","tolerance":0.0,"units":"sessions"},"value":4},"id":"preprod-v1-tenant-95","revision_id":"r1"}
