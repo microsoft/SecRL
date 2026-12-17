@@ -26,6 +26,19 @@ The environment consists 2 main components:
 ![ExCyTIn-Bench](./secgym/assets/overview.png)
 
 
+## Agentic v2 benchmark and generation
+
+The [745-question SecRL v2 release](secgym/questions/agentic/v1/README.md)
+provides shareable questions with investigation context and a separate typed
+answer key. See its [scope and difficulty report](secgym/questions/agentic/v1/SCOPE_AND_DIFFICULTY.md)
+for incident/tenant coverage and calibration-only questions. Telemetry is
+provisioned separately; keep the answer key out of agent inputs.
+
+The [standalone generation guide](secgym/qagen/agentic/README.md) describes the
+unchanged upstream ExCyTIn `default` pipeline and the opt-in SecRL
+`strict-evidence` pipeline. These do not replace the original datasets or the
+historical experiment runner described below.
+
 ## 🛠️ Environment Setup
 
 1. Download database from Hugging Face.
