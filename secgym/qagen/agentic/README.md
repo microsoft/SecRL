@@ -8,13 +8,23 @@ Gym/MySQL experiment runner. There is one generation entry point and two modes:
 | `default` (also used when omitted) | The pinned **ExCyTIn 2.0** `run` command, with the arguments you supply. No SecRL prompts, checkpoints, model substitutions, or extra gates. | Native accepted questions, bands, coverage, and review report. |
 | `strict-evidence` | The **modified SecRL pipeline**: bounded native generation against a verified public source, frozen checkpoints, captured observations, and three trials each for Luna, Astra, and Sol. | Native decisions plus SecRL checkpoint validation, scoring and empirical profiles. |
 
-To use the consolidated benchmark without generating new questions, see the
-[745-question agentic dataset](../../questions/agentic/v1/README.md).
-
 `strict-evidence` names the existing pipeline, not a new grading policy. It
 honors `checkpoint_scoring_policy` in the run configuration; the controller's
 default is `native-checkpoint-grounded-v1`. Historical semantic-policy runs are
 not regraded. A finished run is not necessarily an accepted question.
+
+## Agentic v2 benchmark and generation
+
+To use the benchmark without generating new questions, see the
+[745-question SecRL v2 release](../../questions/agentic/v1/README.md).
+It provides shareable questions with investigation context and a separate typed
+answer key. See its [scope and difficulty report](../../questions/agentic/v1/SCOPE_AND_DIFFICULTY.md)
+for incident/tenant coverage and calibration-only questions. Telemetry is
+provisioned separately; keep the answer key out of agent inputs.
+
+The unchanged upstream ExCyTIn `default` pipeline and the opt-in SecRL
+`strict-evidence` pipeline are documented below. Neither replaces the original
+datasets or the historical experiment runner.
 
 ## Install
 
